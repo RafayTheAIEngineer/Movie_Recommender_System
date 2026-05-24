@@ -66,7 +66,7 @@ def recommend(movie):
 # NOTE : Streamlit UI Design Start here
 
 # title 
-st.title('Movies Recommender System')
+st.title('🚀 Movies Recommender System')
 
 # dropdown menu
 selected_movie_name = st.selectbox('Select Your favourite Movies:', options= movies['title'].values)
@@ -106,3 +106,8 @@ if st.button('Recommend'):
         st.text(names[4])
         st.image(postres[4])
 
+
+
+# Footer Section (Powered by Rafay)
+st.write("---")
+st.caption("© 2026 | Developed by Rafay")
